@@ -1,5 +1,5 @@
 ---
-name: web-page-audit
+name: web-page-visualdesign-audit
 description: |
   指定URLまたは現在開いているWebページを分析し、UX・アクセシビリティ・デザイン・パフォーマンス・SEOの観点から課題を日本語でリストアップするスキル。
   クライアントサイトの評価・提案資料作成・競合調査・自社プロダクト改善など、Webページの問題点を洗い出したいあらゆる場面で使用すること。
